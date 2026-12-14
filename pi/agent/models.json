@@ -4,91 +4,17 @@
       "baseUrl": "https://zenmux.dev/api/v1",
       "apiKey": "$ZENMUX_API_KEY"
     },
-    "zenmux": {
-      "apiKey": "$ZENMUX_API_KEY",
-      "models": [
-        {
-          "id": "anthropic/claude-opus-5.5",
-          "name": "Claude Opus 5.5",
-          "baseUrl": "https://zenmux.dev/api/anthropic",
-          "api": "anthropic-messages",
-          "compat": {
-            "supportsStrictMode": true
-          },
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "xhigh": "xhigh",
-            "max": "max"
-          },
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 1000000,
-          "maxTokens": 128000
-        },
-        {
-          "id": "openai/gpt-6-astra",
-          "name": "GPT-6 Astra",
-          "baseUrl": "https://zenmux.dev/api/v1",
-          "api": "openai-responses",
-          "reasoning": true,
-          "thinkingLevelMap": {
-            "off": null,
-            "minimal": null,
-            "low": "low",
-            "medium": "medium",
-            "high": "high",
-            "xhigh": "xhigh",
-            "max": "max"
-          },
-          "input": [
-            "text",
-            "image"
-          ],
-          "contextWindow": 1050000,
-          "maxTokens": 128000,
-          "compat": {
-            "supportsStrictMode": true,
-            "supportsOpenAIGrammarTools": true,
-            "supportsAdditionalTools": true,
-            "supportsToolSearch": true,
-            "supportsExplicitPromptCacheMode": true
-          }
-        },
-        {
-          "id": "deepseek/deepseek-v4-pro",
-          "name": "DeepSeek V4 Pro",
-          "reasoning": true,
-          "input": [
-            "text"
-          ],
-          "thinkingLevelMap": {
-            "minimal": null,
-            "low": "low",
-            "medium": "medium",
-            "high": "high",
-            "xhigh": null,
-            "max": null
-          },
-          "contextWindow": 1000000,
-          "maxTokens": 384000,
-          "cost": {
-            "input": 1.925,
-            "output": 3.828,
-            "cacheRead": 0.165,
-            "cacheWrite": 0
-          },
-          "compat": {
-            "supportsStrictMode": true,
-            "requiresReasoningContentOnAssistantMessages": true,
-            "thinkingFormat": "openai",
-            "supportsDeveloperRole": false,
-            "supportsMidConvoSystemMessages": true,
-            "supportsLongCacheRetention": false
-          }
-        }
-      ]
+    "openai": {
+      "baseUrl": "https://zenmux.dev/api/v1",
+      "apiKey": "$ZENMUX_API_KEY"
+    },
+    "anthropic": {
+      "baseUrl": "https://zenmux.dev/api/anthropic",
+      "apiKey": "$ZENMUX_API_KEY"
+    },
+    "deepseek": {
+      "baseUrl": "https://zenmux.dev/api/v1",
+      "apiKey": "$ZENMUX_API_KEY"
     }
   }
 }
