@@ -58,6 +58,7 @@ export MANROFFOPT="-c"
 # homebrew
 export HOMEBREW_API_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/api"
 export HOMEBREW_BOTTLE_DOMAIN="https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles"
+export HOMEBREW_CURL_RETRIES=0
 
 # pi-background-tasks
 export PI_BG_FEATURES="process,delegate,fusion,attested"
